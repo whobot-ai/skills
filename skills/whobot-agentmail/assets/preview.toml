@@ -1,0 +1,6 @@
+# 本地预览账户，仅用于 message compose。
+[accounts.preview]
+email = "agent@example.com"
+display-name = "Example Agent"
+signature = "Example Agent\nagent@example.com"
+maildir.root = "."

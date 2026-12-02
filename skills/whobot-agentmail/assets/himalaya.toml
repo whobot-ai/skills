@@ -1,0 +1,15 @@
+[accounts.agent]
+email = "agent@example.com"
+display-name = "Example Agent"
+signature = "Example Agent\nagent@example.com"
+
+imap.server = "imaps://imap.feishu.cn:993"
+imap.sasl.plain.username = "agent@example.com"
+imap.sasl.plain.password.command = ["sh", "-c", 'cat "$HOME/.config/whobot-agentmail/client.secret"']
+
+smtp.server = "smtps://smtp.feishu.cn:465"
+smtp.sasl.plain.username = "agent@example.com"
+smtp.sasl.plain.password.command = ["sh", "-c", 'cat "$HOME/.config/whobot-agentmail/client.secret"']
+
+# 飞书 SMTP 会在服务端保存已发送邮件。
+message.send.save-copy = false

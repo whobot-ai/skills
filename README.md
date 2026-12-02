@@ -10,6 +10,7 @@ Cursor、Cline 等 Agent 工具。部分 skill 会调用官方 CLI，运行要�
 |---|---|---|
 | [clean-commits](skills/clean-commits) | 生成干净、跟随仓库既有风格的 commit message，零 AI 水印 | `npx skills add whobot-ai/skills@clean-commits -g -y` |
 | [whobot-phonecall-skill](skills/whobot-phonecall-skill) | 呼波特 AI 电话数字员工：选型找标杆、标杆介绍、体验通话、个人助理代拨、创建与调优员工、员工状态管理、上传线索外呼 | `npx skills add whobot-ai/skills@whobot-phonecall-skill -g -y` |
+| [whobot-agentmail](skills/whobot-agentmail) | 了解如何给 WhoBot 官方 Agent 邮箱 `agentmail@whobot.com` 写信，或复用其开源配置自建团队邮箱。[配置仓库](https://github.com/whobot-com/agentmail) | `npx skills add whobot-ai/skills@whobot-agentmail -g -y` |
 
 ### 呼波特 AI 电话数字员工
 

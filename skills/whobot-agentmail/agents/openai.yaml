@@ -1,0 +1,4 @@
+interface:
+  display_name: "WhoBot AgentMail Skill"
+  short_description: "了解如何给 WhoBot 官方 Agent 邮箱写信，或复用其配置自建团队邮箱"
+  default_prompt: "用 $whobot-agentmail 从我的邮箱起草一封给 WhoBot 的邮件，询问 Agent 接入方式。"

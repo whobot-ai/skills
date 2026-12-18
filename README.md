@@ -9,7 +9,7 @@ Cursor、Cline 等 Agent 工具。部分 skill 会调用官方 CLI，运行要�
 | Skill | 说明 | 安装 |
 |---|---|---|
 | [clean-commits](skills/clean-commits) | 生成干净、跟随仓库既有风格的 commit message，零 AI 水印 | `npx skills add whobot-ai/skills@clean-commits -g -y` |
-| [whobot-phonecall-skill](skills/whobot-phonecall-skill) | 呼波特 AI 电话数字员工：选型找标杆、标杆介绍、体验通话、个人助理代拨、创建与调优员工、员工状态管理、上传线索外呼 | `npx skills add whobot-ai/skills@whobot-phonecall-skill -g -y` |
+| [whobot-phonecall-skill](skills/whobot-phonecall-skill) | 呼波特 AI 电话数字员工：选型找标杆、标杆介绍、体验通话、个人助理代拨、创建与调优员工、员工状态管理、上传线索外呼与完成通知 | `npx skills add whobot-ai/skills@whobot-phonecall-skill -g -y` |
 | [whobot-agentmail](skills/whobot-agentmail) | 了解如何给 WhoBot 官方 Agent 邮箱 `agentmail@whobot.com` 写信，或复用其开源配置自建团队邮箱。[配置仓库](https://github.com/whobot-com/agentmail) | `npx skills add whobot-ai/skills@whobot-agentmail -g -y` |
 
 ### 呼波特 AI 电话数字员工
@@ -21,7 +21,7 @@ Cursor、Cline 等 Agent 工具。部分 skill 会调用官方 CLI，运行要�
 - 个人助理：替你给餐厅、门店打电话办事（如订位），确认后直接拨出；到点打电话提醒你或家人、同事；查询和充值个人助理分钟，退款与发票在管理平台个人空间办理。
 - 创建与调优：支持多种方式创建、优化自己的数字员工。
 - 员工状态：查看并调整上岗、开工、休息、下岗培训、解雇。
-- 线索外呼：上传客户名单交给员工拨打，查看进度，暂停或恢复。
+- 线索外呼：上传客户名单交给员工拨打，查看进度，暂停或恢复。宿主能在已登录 CLI 的环境中运行定时任务时，可经你同意跟进支持的线索包，处理完成后通知你。
 - 账号：登录、退出、查询企业账户余额。
 - 涉及费用或真实拨打的操作，都会先确认再执行。
 - 运行依赖 Node.js >= 20（含 npm、npx）和官方 `@whobot/cli`；安装与使用流程见 [SKILL.md](skills/whobot-phonecall-skill/SKILL.md) 及其参考资料。
